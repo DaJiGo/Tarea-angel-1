@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Objetos Predefinidos en JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        .ejemplo {
+            background-color: #f5f5f5;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border-left: 5px solid #3498db;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        pre {
+            background-color: #ececec;
+            padding: 10px;
+            border-radius: 3px;
+            overflow-x: auto;
+        }
+        .resultado {
+            font-weight: bold;
+            color: #27ae60;
+        }
+    </style>
+    <script>
+        function mostrarResultado(id, contenido) {
+            document.getElementById(id).innerHTML = contenido;
+        }
+    </script>
+</head>
+<body>
+    <h1>Ejemplos de Objetos Predefinidos en JavaScript</h1>
+
+    <!-- Ejemplo 1: Objeto Date -->
+    <div class="ejemplo">
+        <h2>1. Objeto Date</h2>
+        <p>El objeto Date permite trabajar con fechas y horas.</p>
+        <pre>
+var fechaActual = new Date();
+var año = fechaActual.getFullYear();
+var mes = fechaActual.getMonth() + 1; // Los meses van de 0 a 11
+var dia = fechaActual.getDate();
+var resultado = "Fecha actual: " + dia + "/" + mes + "/" + año;
+        </pre>
+        <p>Resultado: <span id="resultado1" class="resultado"></span></p>
+        <script>
+            var fechaActual = new Date();
+            var año = fechaActual.getFullYear();
+            var mes = fechaActual.getMonth() + 1; // Los meses van de 0 a 11
+            var dia = fechaActual.getDate();
+            var resultado = "Fecha actual: " + dia + "/" + mes + "/" + año;
+            mostrarResultado("resultado1", resultado);
+        </script>
+    </div>
+
+    <!-- Ejemplo 2: Objeto Math -->
+    <div class="ejemplo">
+        <h2>2. Objeto Math</h2>
+        <p>El objeto Math proporciona métodos y propiedades para operaciones matemáticas.</p>
+        <pre>
+var numero = 16;
+var raizCuadrada = Math.sqrt(numero);
+var numeroAleatorio = Math.random();
+var resultado = "Raíz cuadrada de " + numero + " = " + raizCuadrada + 
+             "<br>Número aleatorio entre 0 y 1: " + numeroAleatorio.toFixed(4);
+        </pre>
+        <p>Resultado: <span id="resultado2" class="resultado"></span></p>
+        <script>
+            var numero = 16;
+            var raizCuadrada = Math.sqrt(numero);
+            var numeroAleatorio = Math.random();
+            var resultado = "Raíz cuadrada de " + numero + " = " + raizCuadrada + 
+                         "<br>Número aleatorio entre 0 y 1: " + numeroAleatorio.toFixed(4);
+            mostrarResultado("resultado2", resultado);
+        </script>
+    </div>
+
+    <!-- Ejemplo 3: Objeto String -->
+    <div class="ejemplo">
+        <h2>3. Objeto String</h2>
+        <p>El objeto String ofrece métodos para manipular cadenas de texto.</p>
+        <pre>
+var texto = "JavaScript es un lenguaje de programación muy versátil";
+var longitud = texto.length;
+var mayusculas = texto.toUpperCase();
+var subcadena = texto.substring(0, 10);
+var resultado = "Longitud: " + longitud + " caracteres" +
+             "<br>En mayúsculas: " + mayusculas +
+             "<br>Primeros 10 caracteres: " + subcadena;
+        </pre>
+        <p>Resultado: <span id="resultado3" class="resultado"></span></p>
+        <script>
+            var texto = "JavaScript es un lenguaje de programación muy versátil";
+            var longitud = texto.length;
+            var mayusculas = texto.toUpperCase();
+            var subcadena = texto.substring(0, 10);
+            var resultado = "Longitud: " + longitud + " caracteres" +
+                         "<br>En mayúsculas: " + mayusculas +
+                         "<br>Primeros 10 caracteres: " + subcadena;
+            mostrarResultado("resultado3", resultado);
+        </script>
+    </div>
+
+    <!-- Ejemplo 4: Objeto Array -->
+    <div class="ejemplo">
+        <h2>4. Objeto Array</h2>
+        <p>El objeto Array permite almacenar múltiples valores en una sola variable.</p>
+        <pre>
+var colores = ["rojo", "verde", "azul", "amarillo", "negro"];
+var longitud = colores.length;
+colores.push("blanco");
+colores.sort();
+var resultado = "Número de colores: " + longitud +
+             "<br>Lista ordenada de colores: " + colores.join(", ");
+        </pre>
+        <p>Resultado: <span id="resultado4" class="resultado"></span></p>
+        <script>
+            var colores = ["rojo", "verde", "azul", "amarillo", "negro"];
+            var longitud = colores.length;
+            colores.push("blanco");
+            colores.sort();
+            var resultado = "Número de colores: " + longitud +
+                         "<br>Lista ordenada de colores: " + colores.join(", ");
+            mostrarResultado("resultado4", resultado);
+        </script>
+    </div>
+
+    <!-- Ejemplo 5: Objeto Number -->
+    <div class="ejemplo">
+        <h2>5. Objeto Number</h2>
+        <p>El objeto Number proporciona métodos para trabajar con valores numéricos.</p>
+        <pre>
+var numero = 123.456789;
+var fijo = numero.toFixed(2);
+var exponencial = numero.toExponential(2);
+var precisionFija = numero.toPrecision(4);
+var resultado = "Número original: " + numero +
+             "<br>Con 2 decimales: " + fijo +
+             "<br>Notación exponencial: " + exponencial +
+             "<br>Con 4 dígitos significativos: " + precisionFija;
+        </pre>
+        <p>Resultado: <span id="resultado5" class="resultado"></span></p>
+        <script>
+            var numero = 123.456789;
+            var fijo = numero.toFixed(2);
+            var exponencial = numero.toExponential(2);
+            var precisionFija = numero.toPrecision(4);
+            var resultado = "Número original: " + numero +
+                         "<br>Con 2 decimales: " + fijo +
+                         "<br>Notación exponencial: " + exponencial +
+                         "<br>Con 4 dígitos significativos: " + precisionFija;
+            mostrarResultado("resultado5", resultado);
+        </script>
+    </div>
+</body>
+</html>
